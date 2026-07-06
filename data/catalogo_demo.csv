@@ -1,0 +1,4 @@
+data,azienda,tipo_documento,nome_file,percorso,score,note
+06-07-2026,PEL COM S.R.L.,Visura,PEL_COM_SRL_visura_06-07-2026.pdf,data/archivio/PEL COM S.R.L./07-2026/Visura/PEL_COM_SRL_visura_06-07-2026.pdf,92,Classificazione automatica da nome file
+06-07-2026,BEL GARDEN EUROPE S.R.L.,Email,BEL_GARDEN_email_documentazione_06-07-2026.eml,data/archivio/BEL GARDEN EUROPE S.R.L./07-2026/Email/BEL_GARDEN_email_documentazione_06-07-2026.eml,88,Abbinamento da oggetto email
+06-07-2026,ETS GROUP S.R.L.,Business Plan,ETS_GROUP_business_plan_06-07-2026.pdf,data/archivio/ETS GROUP S.R.L./07-2026/Business Plan/ETS_GROUP_business_plan_06-07-2026.pdf,90,Documento strategico
